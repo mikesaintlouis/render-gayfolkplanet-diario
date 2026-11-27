@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gayfolkplanet-diario.onrender.com/sitemap.xml
